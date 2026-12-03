@@ -80,19 +80,38 @@ transition:.3s;
 .bot{ transform:translateY(-2px);
 }
         
-.asesor{
- background:var(--azul-principal);
-  color:white;
-
-  box-shadow:0 8px 20px rgba(0,59,122,.30);
-
+.btn-asesor{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:14px 28px;
+    background:#005AA9; /* Azul corporativo */
+    color:#ffffff !important;
+    text-decoration:none;
+    border:none;
+    border-radius:14px;
+    font-weight:700;
+    font-size:18px;
+    transition:all .3s ease;
+    
+    /* Sombra similar a WhatsApp */
+    box-shadow:0 8px 25px rgba(0, 90, 169, 0.35);
 }
 
-.asesor:hover{
-  transform:translateY(-2px);
-  background:#005BAC;
+.btn-asesor:hover{
+    background:#00498a;
+    color:#ffffff !important;
+    transform:translateY(-2px);
+    box-shadow:0 12px 30px rgba(0, 90, 169, 0.45);
 }
 
+.btn-asesor:visited,
+.btn-asesor:active,
+.btn-asesor:focus{
+    color:#ffffff !important;
+    text-decoration:none;
+}
 .btn:hover{
 transform:translateY(-2px);
 }
